@@ -37,9 +37,9 @@ env/bin/python -m pip install torch transformers uroman numpy
 env/bin/python server.py
 ```
 
-크롬에서 `http://localhost:8765`를 열고 마이크를 허용합니다. 인형을 누르고 말한 뒤, 다 말하면 한 번 더 누릅니다.
+크롬에서 `http://localhost:8765`를 열고 마이크를 허용합니다. 인형을 누르고 말하면, 말을 멈췄을 때 자동으로 대답합니다.
 
-## 링크
+## 링크로 공유하기
 
 Cloudflare의 `cloudflared`를 설치하고, 서버를 켜 둔 채로 새 터미널에서 실행합니다.
 
