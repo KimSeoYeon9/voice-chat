@@ -14,6 +14,42 @@ STT와 TTS를 이용한 방식이며, 세 가지 AI 모델이 모두 내 컴퓨�
 
 맥에서는 맥 GPU(Apple M 시리즈), 윈도우에서는 엔비디아 GPU를 자동으로 찾아서 씁니다. GPU가 없으면 CPU로 돌아가서 느립니다.
 
+## TTS 목소리 종류
+
+한국어를 읽을 수 있는 TTS 모델과 목소리를 정리했습니다. 땅콩이는 이 중 MMS-TTS를 씁니다.
+
+| TTS | 목소리 | 돌아가는 곳 |
+|---|---|---|
+| **MMS-TTS (사용 중)** | 한국어 기본 목소리 1가지 | 내 컴퓨터 |
+| MeloTTS | 한국어 목소리 1가지 (KR) | 내 컴퓨터 |
+| Qwen3-TTS | 목소리 9가지 (아래 표) | 내 컴퓨터 |
+| Microsoft Azure | SunHi(여성), InJoon(남성), Hyunsu(남성), BongJin, GookMin, JiMin, SeoHyeon, SoonBok, YuJin | 인터넷 서버 |
+
+Qwen3-TTS의 목소리 9가지는 모두 한국어를 읽을 수 있고, 원래 한국어 목소리는 Sohee입니다.
+
+| 목소리 | 성별 | 특징 | 원래 언어 |
+|---|---|---|---|
+| Sohee | 여성 | 따뜻하고 감정이 풍부함 | 한국어 |
+| Ono_Anna | 여성 | 가볍고 장난스러움 | 일본어 |
+| Vivian | 여성 | 밝고 개성 있음 | 중국어 |
+| Serena | 여성 | 따뜻하고 부드러움 | 중국어 |
+| Uncle_Fu | 남성 | 낮고 중후함 | 중국어 |
+| Dylan | 남성 | 젊고 자연스러움 | 중국어 (베이징) |
+| Eric | 남성 | 활기차고 살짝 허스키함 | 중국어 (쓰촨) |
+| Ryan | 남성 | 힘 있고 리듬감 있음 | 영어 |
+| Aiden | 남성 | 밝고 또렷함 | 영어 |
+
+### 땅콩이의 목소리
+
+`facebook/mms-tts-kor`의 기본 목소리를 1.25배 높여서 귀여운 톤으로 만들고, 말이 빨라지지 않게 속도를 맞췄습니다. 높이는 `server.py`의 `CUTE` 숫자로 바꿀 수 있습니다. 1이면 원래 목소리이고, 숫자가 클수록 높아집니다. 특정 인물의 목소리를 따라 한 것이 아닙니다.
+
+### 출처
+
+- [MMS-TTS](https://huggingface.co/facebook/mms-tts-kor)
+- [MeloTTS](https://huggingface.co/myshell-ai/MeloTTS-Korean)
+- [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)
+- [Azure 한국어 목소리 목록](https://json2video.com/ai-voices/azure/languages/korean/)
+
 ## 파일
 
 | 파일 | 설명 |
